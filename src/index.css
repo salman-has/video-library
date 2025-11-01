@@ -1,0 +1,30 @@
+/* Responsive Table Fix */
+.table-responsive {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin-top: 10px;
+}
+
+.admin-table {
+  min-width: 550px; /* enough space for actions */
+  margin: 0 auto;
+}
+
+.admin-table iframe {
+  width: 150px;
+  height: 90px;
+  border-radius: 6px;
+}
+
+/* Mobile tweak */
+@media (max-width: 576px) {
+  .admin-table {
+    font-size: 14px;
+    min-width: 480px; /* avoid cutting last column */
+  }
+  .admin-table th,
+  .admin-table td {
+    white-space: nowrap;
+    text-align: center;
+  }
+}

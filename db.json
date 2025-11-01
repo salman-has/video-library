@@ -1,0 +1,100 @@
+{
+  "admin": [
+    {
+      "id": "1",
+      "admin_id": "john_admin",
+      "password": "john@123"
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "user_id": "david_nit",
+      "user_name": "David",
+      "password": "david1",
+      "email": "david@outlook.com"
+    },
+    {
+      "id": "c566",
+      "user_id": "sam123",
+      "user_name": "Samson",
+      "password": "sam@11",
+      "email": "sam@gmail.com"
+    },
+    {
+      "id": "9e71",
+      "user_id": "john_123",
+      "user_name": "john_admin",
+      "password": "john@123",
+      "email": "salmanhas70@gmail.com"
+    }
+  ],
+  "categories": [
+    {
+      "id": "1",
+      "category_id": 1,
+      "category_name": "Java"
+    },
+    {
+      "id": "2",
+      "category_id": 2,
+      "category_name": "React"
+    },
+    {
+      "id": "3",
+      "category_id": 3,
+      "category_name": "AWS"
+    },
+    {
+      "id": "4",
+      "category_id": "4",
+      "category_name": "Python for beginner"
+    }
+  ],
+  "videos": [
+    {
+      "title": "Java API By Mr. Ravishankar",
+      "description": "Java Stream API Tutorials",
+      "url": "https://www.youtube.com/embed/U2PiMIS75jU",
+      "likes": 3000,
+      "views": 700,
+      "dislikes": 0,
+      "category_id": 1,
+      "comments": "thank you for new videos",
+      "id": "1"
+    },
+    {
+      "title": "React 19 FAQ's",
+      "description": "React JS Interview Tips",
+      "url": "https://www.youtube.com/embed/NJVQA10RPuA",
+      "likes": 300,
+      "views": 400,
+      "dislikes": 0,
+      "category_id": 2,
+      "comments": "Please upload more videos",
+      "id": "123e"
+    },
+    {
+      "title": "django full stack",
+      "description": "beginer django flex ",
+      "url": "https://www.youtube.com/embed/U2PiMIS75jU",
+      "likes": 22233,
+      "views": 1222,
+      "dislikes": 333,
+      "category_id": 3,
+      "comments": "thank you for new videos",
+      "id": "325d"
+    },
+    {
+      "id": "834d",
+      "title": "python tutorial",
+      "description": "tutoriaals for beginner in easy way",
+      "url": "https://www.youtube.com/embed/U2PiMIS75jU",
+      "likes": 34343,
+      "views": 0,
+      "dislikes": 0,
+      "category_id": 4,
+      "comments": "thank you for new videos"
+    }
+  ]
+}

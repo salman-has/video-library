@@ -9,7 +9,7 @@
     "lint": "eslint .",
     "preview": "vite preview",
     "api": "npx json-server db.json --watch --port=3000",
-    "start":"node server.js"
+    "start": "node server.js"
   },
   "dependencies": {
     "@emotion/react": "^11.14.0",

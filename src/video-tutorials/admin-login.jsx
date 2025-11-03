@@ -16,7 +16,7 @@ export function AdminLogin(){
             password: ''
         },
         onSubmit : (admin)=>{
-              axios.get('http://localhost:3000/admin')
+              axios.get('https://video-library-4ine.onrender.com/admin')
               .then(response=>{
                    var adminuser = response.data.find(item=> item.admin_id===admin.admin_id);
                    if(adminuser){
@@ -59,7 +59,7 @@ export function AdminLogin(){
                 </div>
             </form>
         </div>
-        <div className="col-12 col-md-6 text-center text-white"><h>clumn2</h></div>
+        <div className="col-12 col-md-6 text-center text-white">clumn2</div>
         </div>
         
     )

@@ -19,7 +19,7 @@ export function UserDashboard(){
     }
 
     function LoadVideos(){
-        axios.get(`http://localhost:3000/videos`)
+        axios.get(`https://video-library-4ine.onrender.com/videos`)
         .then(response=>{
             setVideos(response.data);
         })

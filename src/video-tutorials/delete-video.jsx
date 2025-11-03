@@ -22,7 +22,7 @@ export function DeleteVideo(){
     let params = useParams();
 
     function LoadCategories(){
-        axios.get(`http://localhost:3000/categories`)
+        axios.get(`https://video-library-4ine.onrender.com/categories`)
         .then(response=>{
             response.data.unshift({category_id:-1, category_name:'Select Category'});
             setCategories(response.data);
@@ -30,7 +30,7 @@ export function DeleteVideo(){
     }
 
     function LoadVideo(){
-        axios.get(`http://localhost:3000/videos/${params.id}`)
+        axios.get(`https://video-library-4ine.onrender.com/videos/${params.id}`)
         .then(response=>{
              setVideo(response.data);
         })
@@ -42,7 +42,7 @@ export function DeleteVideo(){
     },[])
 
     function handleYesClick(){
-        axios.delete(`http://localhost:3000/videos/${params.id}`)
+        axios.delete(`https://video-library-4ine.onrender.com/videos/${params.id}`)
         .then(()=>{console.log('deleted')});
         alert('Deleted Successfully..');
         navigate('/admin-dashboard');

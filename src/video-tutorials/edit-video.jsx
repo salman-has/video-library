@@ -41,7 +41,7 @@ export function EditVideo(){
                 category_id:parseInt(video.category_id),
                 comments: video.comments
             }
-            axios.put(`http://localhost:3000/videos/${params.id}`, parsedVideo)
+            axios.put(`https://video-library-4ine.onrender.com/videos/${params.id}`, parsedVideo)
             .then(()=>{console.log('Updated..')})
             alert('Video Updated Successfully..');
             navigate('/admin-dashboard');
@@ -50,7 +50,7 @@ export function EditVideo(){
     })
 
     function LoadCategories(){
-        axios.get(`http://localhost:3000/categories`)
+        axios.get(`https://video-library-4ine.onrender.com/categories`)
         .then(response=>{
             response.data.unshift({category_id:-1, category_name:'Select Category'});
             setCategories(response.data);
@@ -59,7 +59,7 @@ export function EditVideo(){
     }
 
     function LoadVideo(){
-        axios.get(`http://localhost:3000/videos/${params.id}`)
+        axios.get(`https://video-library-4ine.onrender.com/videos/${params.id}`)
         .then(response=>{
              setVideo(response.data);
              

@@ -18,7 +18,7 @@ export function UserRegister() {
             email: ''
         },
         onSubmit: (user) => {
-            axios.post(`http://localhost:3000/users`, user)
+            axios.post(`https://video-library-4ine.onrender.com/users`, user)
                 .then(() => { console.log('registered') });
             alert('User Registered Successfully');
             navigate('/user-login');
@@ -26,7 +26,7 @@ export function UserRegister() {
     })
 
     function handleVerifyUserId(e) {
-        axios.get(`http://localhost:3000/users`)
+        axios.get(`https://video-library-4ine.onrender.com/users`)
             .then(response => {
                 for (var user of response.data) {
                     if (user.user_id === e.target.value) {

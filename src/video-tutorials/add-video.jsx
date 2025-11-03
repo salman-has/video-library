@@ -30,7 +30,7 @@ export function AddVideo(){
                 category_id:parseInt(video.category_id),
                 comments: video.comments
             }
-            axios.post('http://localhost:3000/videos', parsedVideo)
+            axios.post('https://video-library-4ine.onrender.com/videos', parsedVideo)
             .then(()=>{
                 console.log('video added');
             })
@@ -40,7 +40,7 @@ export function AddVideo(){
     })
 
     useEffect(()=>{
-        axios.get(`http://localhost:3000/categories`)
+        axios.get(`https://video-library-4ine.onrender.com/categories`)
         .then(response=>{
             response.data.unshift({category_id:-1, category_name:'Select Category'});
             setCategories(response.data);

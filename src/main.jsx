@@ -15,6 +15,7 @@ createRoot(document.getElementById('root')).render(
   
     <CookiesProvider>
         <Provider store={store}>   
+       
                 <VideoTutorialIndex /> 
         </Provider>
     </CookiesProvider>

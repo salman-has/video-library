@@ -22,7 +22,7 @@ export function AdminDashboard() {
     const LoadVideos = useCallback(() => {
         setLoading(true);
         axios
-            .get(`http://localhost:3000/videos`)
+            .get(`https://video-library-4ine.onrender.com/videos`)
             .then((response) => {
                 setVideos(response.data);
                 setLoading(false);
@@ -37,7 +37,7 @@ export function AdminDashboard() {
     const handleDelete = useCallback((id) => {
         if (window.confirm("Are you sure you want to delete this video?")) {
             axios
-                .delete(`http://localhost:3000/videos/${id}`)
+                .delete(`https://video-library-4ine.onrender.com/videos/${id}`)
                 .then(() => {
                     setVideos((prevVideos) =>
                         prevVideos.filter((video) => video.id !== id)
